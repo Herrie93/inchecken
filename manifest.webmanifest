@@ -1,6 +1,6 @@
 {
-  "name": "Inchecken",
-  "short_name": "Inchecken",
+  "name": "Wellpass",
+  "short_name": "Wellpass",
   "description": "Je check-in om te tonen bij de balie van je gym.",
   "lang": "nl",
   "start_url": "./",
