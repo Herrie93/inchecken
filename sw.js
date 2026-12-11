@@ -1,6 +1,6 @@
 /* Inchecken: works offline. The app opens at once from its cache and refreshes that cache in the background;
    a gym's brand file is fetched fresh when there is a connection. Change CACHE to force a full refresh. */
-const CACHE='inchecken-v1';
+const CACHE='inchecken-v2';
 const SHELL=['./','manifest.webmanifest','icon-192.png','icon-512.png'];
 
 self.addEventListener('install',e=>{
